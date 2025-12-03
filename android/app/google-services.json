@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "840861438654",
+    "project_id": "mahasiswaapp-d559c",
+    "storage_bucket": "mahasiswaapp-d559c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:840861438654:android:f8a2b0e186dd51359304ef",
+        "android_client_info": {
+          "package_name": "com.mahasiswaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJDfkREuQ7JNDhoKHW7eVw0jXKozB5Els"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:840861438654:android:b28d33dc09d113639304ef",
+        "android_client_info": {
+          "package_name": "com.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJDfkREuQ7JNDhoKHW7eVw0jXKozB5Els"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
